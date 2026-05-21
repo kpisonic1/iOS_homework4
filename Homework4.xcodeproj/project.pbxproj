@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		2A79CD802FBE7BB700AF7C40 /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = 2A79CD7F2FBE7BB700AF7C40 /* Kingfisher */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		2A79CD3E2FBE75E500AF7C40 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -52,6 +56,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2A79CD802FBE7BB700AF7C40 /* Kingfisher in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,6 +83,7 @@
 				2A79CD322FBE75E400AF7C40 /* Homework4 */,
 				2A79CD402FBE75E500AF7C40 /* Homework4Tests */,
 				2A79CD4A2FBE75E500AF7C40 /* Homework4UITests */,
+				2A79CD7E2FBE7BB700AF7C40 /* Frameworks */,
 				2A79CD312FBE75E400AF7C40 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -90,6 +96,13 @@
 				2A79CD472FBE75E500AF7C40 /* Homework4UITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		2A79CD7E2FBE7BB700AF7C40 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -112,6 +125,7 @@
 			);
 			name = Homework4;
 			packageProductDependencies = (
+				2A79CD7F2FBE7BB700AF7C40 /* Kingfisher */,
 			);
 			productName = Homework4;
 			productReference = 2A79CD302FBE75E400AF7C40 /* Homework4.app */;
@@ -195,6 +209,9 @@
 			);
 			mainGroup = 2A79CD272FBE75E400AF7C40;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				2A79CD7D2FBE7BB000AF7C40 /* XCRemoteSwiftPackageReference "Kingfisher" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 2A79CD312FBE75E400AF7C40 /* Products */;
 			projectDirPath = "";
@@ -570,6 +587,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		2A79CD7D2FBE7BB000AF7C40 /* XCRemoteSwiftPackageReference "Kingfisher" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/onevcat/Kingfisher.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.9.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		2A79CD7F2FBE7BB700AF7C40 /* Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 2A79CD7D2FBE7BB000AF7C40 /* XCRemoteSwiftPackageReference "Kingfisher" */;
+			productName = Kingfisher;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 2A79CD282FBE75E400AF7C40 /* Project object */;
 }
